@@ -57,8 +57,8 @@ Ce portfolio documente mes laboratoires pratiques, mes procédures de dépannage
 ---
 # English version
 
-## Professional Summary
-IT Technician and Analyst based in **Sorel-Tracy, Quebec**, holding an AEC in Windows and Linux Network Management with two years of hands-on experience in Tier 1 and Tier 2 technical support and infrastructure administration within a demanding enterprise environment (EVLO Energy Storage, a Hydro-Québec subsidiary).
+> [!INFO] Professional Summary
+> IT Technician and Analyst based in **Sorel-Tracy, Quebec**, holding an AEC in Windows and Linux Network Management with two years of hands-on experience in Tier 1 and Tier 2 technical support and infrastructure administration within a demanding enterprise environment (EVLO Energy Storage, a Hydro-Québec subsidiary).
 
 Comfortable with both on-site hardware troubleshooting and remote diagnostics, I work across Windows and Linux environments, Active Directory, virtualization (VMware), local networking, and ITSM incident management. Bilingual (French and English), methodical, and service-oriented, I maintained a **4.8/5 user satisfaction rating across 850+ resolved tickets**.
 
@@ -83,7 +83,8 @@ This portfolio documents my hands-on labs, troubleshooting procedures, and ongoi
 * **Active Directory, Networking & Virtualization:** Managed hybrid accounts and access permissions (on-premises Active Directory and Entra ID), supported DNS, DHCP, GPO, VPN, and VLAN services, and operated within VMware virtualized environments.
 * **ITSM & Security Compliance:** Logged and tracked incidents in Jira Service Management (ITIL-aligned), authored technical procedures, and adhered strictly to security policies in a critical environment.
 
-> **Key Achievement:** Maintained a **4.8/5 user satisfaction rating** across more than 850 resolved tickets.
+> [!SUCCESS] Key Achievement
+> Maintained a **4.8/5 user satisfaction rating** across more than 850 resolved tickets.
 
 ### Infrastructure Projects & Technical Development
 **Hands-On Labs & Continuing Education** | *July 2025 – Present*
