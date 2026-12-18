@@ -2,58 +2,56 @@
 layout: ../layouts/AboutLayout.astro
 title: "À propos / About Me"
 ---
+[Version française](#version-française) | [English version](#english-version)
 
-> [!INFO] Profil Professionnel | Professional Summary
-> **FR:** Technicien TI spécialisé dans les infrastructures cloud et la cybersécurité. Fort de 2 ans d'expérience technique intensive au sein d'un environnement entreprise (filiale d'Hydro-Québec) et soutenu par un solide bagage antérieur en relations clients et gestion opérationnelle. Reconnu pour ma capacité à résoudre des incidents complexes (Niveau 2-3) sous pression, tout en maintenant un taux de satisfaction utilisateur exceptionnel de 4.8/5.
->
-> **EN:** IT Technician specializing in cloud infrastructure and cybersecurity. Backed by 2 years of intensive technical experience in an enterprise environment and a strong prior background in client relations and operational management. Recognized for the ability to resolve complex incidents (Tier 2-3) under pressure while maintaining an exceptional user satisfaction rate of 4.8/5.
+# Version française
+> [!INFO] Profil Professionnel
+> Technicien et analyste TI basé à **Sorel-Tracy (Québec)**, titulaire d'une AEC en gestion de réseaux Windows et Linux et fort de deux années d'expérience en soutien technique (niveaux 1 et 2) et en administration d'infrastructures au sein d'un environnement d'entreprise exigeant (EVLO Stockage Énergie, filiale d'Hydro-Québec).
 
-## 🎯 Objectif | Objective
+Habitué aux interventions sur le terrain autant qu'au diagnostic à distance, j'interviens sur les environnements Windows et Linux, Active Directory, la virtualisation (VMware), les réseaux locaux et la gestion d'incidents ITSM. Bilingue (français et anglais), rigoureux et orienté service, j'ai maintenu un taux de satisfaction utilisateur de **4,8/5 sur plus de 850 billets traités**.
 
-**Technicien TI / Spécialiste Infrastructure et Sécurité**  
-*(IT Technician / Infrastructure & Security Specialist)*
+Ce portfolio documente mes laboratoires pratiques, mes procédures de dépannage et mon perfectionnement continu en infrastructure, infonuagique Azure et automatisation.
 
-## 🛠 Compétences Clés | Core Competencies
+## Compétences Clés
 
-| Domaine / Domain | Technologies & Compétences / Skills |
+| Domaine | Technologies et compétences |
 | :--- | :--- |
-| **`Écosystème Microsoft`** | Microsoft 365, Azure, Entra ID (MFA, Accès conditionnels), Active Directory (GPO, DNS, DHCP) |
-| **`Infrastructures & Virtualisation`** | Gestion de serveurs physiques, VMware, Surveillance avancée des capacités |
-| **`Réseaux & Cybersécurité`** | Protocoles TCP/IP, Switch, Firewalls, VPN, VLAN, Gestion des vulnérabilités |
-| **`Opérations & Automatisation`** | Escalade L2/L3, Analyse de la cause racine (RCA), Documentation ITIL, PowerShell, Jira |
+| **Systèmes & Identités** | Windows (Client et Serveur), Active Directory (GPO, DNS, DHCP), Entra ID, Microsoft 365, Linux (Ubuntu) |
+| **Déploiement & Virtualisation** | Installation et dépannage matériel (postes, serveurs, périphériques), gestion d'inventaire, Intune / GPO, VMware, Docker |
+| **Réseautique & Sécurité** | TCP/IP, VLAN, VPN, principes pare-feu, notions de configuration Cisco, application des politiques de sécurité informatique |
+| **Support & Méthodes** | Soutien utilisateurs N1/N2, Jira Service Management, Bossdesk, bonnes pratiques ITIL, documentation technique, bases PowerShell |
+| **Langues** | Français (fonctionnel), Anglais (fonctionnel), Thaï (langue maternelle) |
 
-## 💼 Expérience Professionnelle | Professional Experience
+## Expérience Professionnelle
 
-### Analyste Technique en informatique / Support Infrastructure
-**EVLO Stockage Énergie (Filiale d'Hydro-Québec)** | *2023 – 2025*
+### Analyste Technique en informatique
+**EVLO Stockage Énergie** *(Filiale d'Hydro-Québec)* | *Juin 2023 – Juin 2025*
 
-- **Support Avancé & Escalade (Niveau 2) :** Prise en charge, diagnostic avancé et résolution d'incidents technologiques complexes (matériels, réseaux, accès) pour les utilisateurs finaux.
-- **Administration Systèmes & Cybersécurité :** Gestion complète du cycle de vie des identités hybrides (Active Directory vers Entra ID). Application des politiques de sécurité réseau (VPN, VLAN, Firewalls) pour protéger l'intégrité de l'environnement de production.
-- **Maintenance des Infrastructures :** Participation à l'exploitation des environnements serveurs locaux et virtuels (VMware), garantissant la haute disponibilité et la performance des systèmes.
-- **Amélioration Continue :** Déploiement structuré de stations de travail, standardisation des processus de support et rédaction de documentation technique avancée via Jira Service Management.
+* **Soutien aux utilisateurs et terrain (Niveaux 1 et 2) :** Prise en charge, diagnostic et résolution d'incidents matériels, logiciels, réseau et d'accès, en personne et à distance.
+* **Postes, serveurs et inventaire :** Installation, configuration, mise à niveau et déploiement de stations de travail et périphériques avec intégration au contrôleur de domaine ; maintien rigoureux de l'inventaire matériel.
+* **Administration Active Directory, réseaux et virtualisation :** Gestion des comptes et accès hybrides (Active Directory local et Entra ID), support DNS, DHCP, GPO, VPN et VLAN, et exploitation d'environnements VMware.
+* **Suivi ITSM et sécurité :** Enregistrement et suivi des incidents dans Jira Service Management (aligné ITIL), rédaction de procédures techniques et respect strict des politiques de sécurité en milieu critique.
 
-> [!SUCCESS] Résultat Clé | Key Achievement
-> Maintien d'un taux de résolution exceptionnel avec une satisfaction utilisateur de **4.8/5** sur plus de 850 billets.
+> [!SUCCESS] Résultat Clé
+> Taux de satisfaction utilisateur de **4,8/5** sur plus de 850 billets traités.
 
-### Expériences Antérieures : Gestion & Communications / Prior Experience
-**Diverses entreprises (Ventes, Marketing, Production Télévisuelle)** | *Thaïlande (Avant 2022)*
+### Projets d'infrastructure et perfectionnement technique
+**Laboratoires pratiques et formation continue** | *Juillet 2025 – Présent*
+* Déploiement et administration d'environnements serveurs Linux, conteneurisation (Docker), accès sécurisés SSH et automatisation de tâches système.
+* Travaux pratiques sur **Microsoft Azure** (réseaux virtuels, groupes de sécurité NSG, routage, identités Entra ID et modèles ARM) documentés sur ce portfolio.
 
-- **FR:** Développement de compétences transversales (Soft Skills) cruciales pour les opérations TI. Gestion proactive des attentes clients, communication stratégique et résolution de problèmes sous haute pression lors de productions soumises à des délais stricts. Ces expériences constituent la fondation de mon approche orientée client et de mon efficacité en gestion d'incidents.
-- **EN:** Developed highly transferable soft skills crucial for IT operations. Proactive management of client expectations, strategic communication, and problem-solving in high-pressure environments with strict production deadlines. These experiences form the foundation of my customer-centric approach and efficiency in incident management.
+### Expériences antérieures — Relations clients et opérations
+**Ventes, marketing et production télévisuelle** *(Thaïlande)* | *Avant 2022*
+* Développement d'une forte approche orientée client, d'une communication claire et d'une capacité à gérer des priorités sous pression dans des environnements à échéances strictes — des atouts directement transférés au soutien TI quotidien.
 
-## 🎓 Formation | Education
+## Formation
+* **AEC – Gestionnaire de réseaux Windows et Linux** | *Avril 2022 – Septembre 2023* — Cégep Édouard-Montpetit, Québec
+* **Baccalauréat en Arts – Spécialisation en Communications** | *Mai 2009 – Mai 2012* — Université Rajabhat Chandrakasem, Thaïlande
+* **DES et DEP – Administration, Commerce et Informatique** | *Mars 2004 – Avril 2007* — Collège technique d'Amnat Charoen, Thaïlande
 
-- **AEC - Gestionnaire de Réseaux Windows et Linux**  
-  *Cégep Édouard-Montpetit, Québec*
-- **Baccalauréat en Arts – Spécialisation en Communications**  
-  *Thaïlande*
-- **Diplôme d'études professionnelles (DEP) - Administration et Informatique**  
-  *Thaïlande* (Base technique initiale justifiant l'évolution dans le domaine TI)
+## Formation continue (en cours)
+* **Préparation à la certification Microsoft Azure Administrator (AZ-104)** — *En cours (KodeKloud)* : réseaux virtuels, identités Entra ID, stockage et gouvernance.
+* **Parcours DevOps & Automatisation** — *En cours (KodeKloud)* : Linux, conteneurs Docker et automatisation de tâches d'infrastructure.
+* **Notions de réseautique Cisco (CCNA)** — *Autoformation en cours*.
 
-## 🚀 Développement Continu | Ongoing Development
-
-**1. Microsoft Certified: Azure Administrator Associate (AZ-104)**
-*   **Focus :** Gestion sécurisée des identités Entra ID, gouvernance Azure et réseaux virtuels.
-
-**2. KodeKloud DevOps Learning Path**
-*   **Focus :** Automatisation des opérations TI et scripting.
+---
