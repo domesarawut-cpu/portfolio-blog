@@ -55,3 +55,52 @@ Ce portfolio documente mes laboratoires pratiques, mes procédures de dépannage
 * **Notions de réseautique Cisco (CCNA)** — *Autoformation en cours*.
 
 ---
+# English version
+
+## Professional Summary
+IT Technician and Analyst based in **Sorel-Tracy, Quebec**, holding an AEC in Windows and Linux Network Management with two years of hands-on experience in Tier 1 and Tier 2 technical support and infrastructure administration within a demanding enterprise environment (EVLO Energy Storage, a Hydro-Québec subsidiary).
+
+Comfortable with both on-site hardware troubleshooting and remote diagnostics, I work across Windows and Linux environments, Active Directory, virtualization (VMware), local networking, and ITSM incident management. Bilingual (French and English), methodical, and service-oriented, I maintained a **4.8/5 user satisfaction rating across 850+ resolved tickets**.
+
+This portfolio documents my hands-on labs, troubleshooting procedures, and ongoing technical development in infrastructure, Microsoft Azure, and automation.
+
+## Core Competencies
+
+| Domain | Technologies & Skills |
+| :--- | :--- |
+| **Systems & Identity** | Windows (Client & Server), Active Directory (GPO, DNS, DHCP), Entra ID, Microsoft 365, Linux (Ubuntu) |
+| **Deployment & Virtualization** | Hardware installation and troubleshooting (workstations, servers, peripherals), asset inventory, Intune / GPO, VMware, Docker |
+| **Networking & Security** | TCP/IP, VLAN, VPN, firewall fundamentals, Cisco configuration basics, IT security policy compliance |
+| **Support & Processes** | Tier 1/2 user support, Jira Service Management, Bossdesk, ITIL best practices, technical documentation, PowerShell fundamentals |
+| **Languages** | French (Working proficiency), English (Working proficiency), Thai (Native) |
+
+## Professional Experience
+
+### IT Technical Analyst
+**EVLO Energy Storage** *(Hydro-Québec Subsidiary)* | *June 2023 – June 2025*
+* **Tier 1/2 & On-Site Support:** Diagnosed and resolved hardware, software, network, and access incidents both on-site and remotely.
+* **Workstations, Servers & Inventory:** Installed, configured, upgraded, and deployed workstations and peripherals with secure domain integration; maintained accurate hardware inventory.
+* **Active Directory, Networking & Virtualization:** Managed hybrid accounts and access permissions (on-premises Active Directory and Entra ID), supported DNS, DHCP, GPO, VPN, and VLAN services, and operated within VMware virtualized environments.
+* **ITSM & Security Compliance:** Logged and tracked incidents in Jira Service Management (ITIL-aligned), authored technical procedures, and adhered strictly to security policies in a critical environment.
+
+> **Key Achievement:** Maintained a **4.8/5 user satisfaction rating** across more than 850 resolved tickets.
+
+### Infrastructure Projects & Technical Development
+**Hands-On Labs & Continuing Education** | *July 2025 – Present*
+* Deployed and administered Linux server environments, Docker containerization, secure SSH access, and system task automation.
+* Completed hands-on **Microsoft Azure** labs (virtual networks, NSGs, routing, Entra ID, and ARM templates) documented on this portfolio.
+
+### Prior Experience — Client Relations & Operations
+**Sales, Marketing & Television Production** *(Thailand)* | *Prior to 2022*
+* Built strong customer-focused communication skills, expectation management, and composure under tight deadlines—directly transferable to day-to-day IT support and incident handling.
+
+## Education
+* **AEC – Windows and Linux Network Management** | *April 2022 – September 2023* — Cégep Édouard-Montpetit, Quebec
+* **Bachelor of Arts – Major in Communication Arts** | *May 2009 – May 2012* — Rajabhat Chandrakasem University, Thailand
+* **High School & Vocational Diploma (DEP) – Business Administration & IT** | *March 2004 – April 2007* — Amnat Charoen Technical College, Thailand
+
+## Ongoing Development (In Progress)
+* **Microsoft Azure Administrator (AZ-104) Exam Preparation** — *In progress (KodeKloud)*: virtual networking, Entra ID, storage, and governance.
+* **DevOps & Automation Learning Path** — *In progress (KodeKloud)*: Linux, Docker containers, and infrastructure automation.
+* **Cisco Networking Fundamentals (CCNA)** — *Self-study in progress*.
+
